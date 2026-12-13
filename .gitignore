@@ -2,3 +2,6 @@
 **/*.private*
 outputs/
 scripts/mech_interp/output/
+ethan/outputs/
+ethan/figures/
+__pycache__/
